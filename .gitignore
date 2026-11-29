@@ -1,0 +1,22 @@
+# The local GitHub Actions runner lives inside this checkout. Keep its code,
+# credentials, work folders, service metadata, and diagnostics out of Git.
+/.gha-runner/
+**/.credentials
+**/.credentials_rsaparams
+**/.runner
+**/.service
+**/_diag/
+**/_work/
+**/_temp/
+**/runner.log
+**/runner.*.log
+
+# Local and generated build output.
+/.feed-output/
+*.tmp
+*.log
+
+# Keep the pinned release input even though CS3 packages are generally outputs.
+*.cs3
+!/publish-input/
+!/publish-input/*.cs3

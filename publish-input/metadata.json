@@ -1,0 +1,14 @@
+{
+  "plugin": "StreamplayForAuras",
+  "version": 723,
+  "archive_sha256": "dc9c7327267d80a01ade2298801c081d6492cbdd3e721dff47456763b8ee5bc9",
+  "package_size_bytes": 2269327,
+  "provider_count": 75,
+  "catalog_rails": 15,
+  "upstream_streamplay_version": 718,
+  "accepted_base_version": 722,
+  "static_audit": "passed",
+  "orbit_enablement": "not tested",
+  "device_installation": "not tested",
+  "live_playback": "not tested"
+}

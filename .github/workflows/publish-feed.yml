@@ -1,0 +1,74 @@
+name: Publish plugin feed
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: auras-extensions-publish-feed
+  cancel-in-progress: false
+
+jobs:
+  guard:
+    name: Require dispatch from main
+    runs-on: windows-latest
+    steps:
+      - name: Reject non-main or unexpected repository dispatches
+        shell: pwsh
+        run: |
+          if ($env:GITHUB_EVENT_NAME -cne 'workflow_dispatch') {
+            throw 'This publication must be started with workflow_dispatch.'
+          }
+          if ($env:GITHUB_REF -cne 'refs/heads/main') {
+            throw 'Select the trusted main branch when dispatching this workflow.'
+          }
+          if ($env:GITHUB_REPOSITORY -cne 'SMRiaz-SA/Auras-Orbit-Extensions') {
+            throw 'This workflow is configured for SMRiaz-SA/Auras-Orbit-Extensions only.'
+          }
+
+  publish:
+    name: Verify and publish the builds feed
+    needs: guard
+    if: needs.guard.result == 'success' && github.ref == 'refs/heads/main'
+    runs-on: [self-hosted, Windows, X64, auras-extensions-publisher]
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - name: Check out trusted main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: Validate package and prepare feed files
+        shell: pwsh
+        env:
+          FEED_OUTPUT: ${{ runner.temp }}\auras-feed-${{ github.run_id }}-${{ github.run_attempt }}
+        run: .\scripts\prepare-feed.ps1 -OutputPath $env:FEED_OUTPUT
+
+      - name: Publish the feed on builds
+        shell: pwsh
+        env:
+          FEED_OUTPUT: ${{ runner.temp }}\auras-feed-${{ github.run_id }}-${{ github.run_attempt }}
+        run: .\scripts\publish-feed.ps1 -FeedPath $env:FEED_OUTPUT
+
+      - name: Remove temporary feed output
+        if: always()
+        shell: pwsh
+        env:
+          FEED_OUTPUT: ${{ runner.temp }}\auras-feed-${{ github.run_id }}-${{ github.run_attempt }}
+        run: |
+          $tempRoot = [System.IO.Path]::GetFullPath($env:RUNNER_TEMP).TrimEnd(
+            [char[]]@([System.IO.Path]::DirectorySeparatorChar, [System.IO.Path]::AltDirectorySeparatorChar))
+          $feedOutput = [System.IO.Path]::GetFullPath($env:FEED_OUTPUT)
+          $requiredPrefix = $tempRoot + [System.IO.Path]::DirectorySeparatorChar
+          if (-not $feedOutput.StartsWith($requiredPrefix, [System.StringComparison]::OrdinalIgnoreCase)) {
+            throw 'Refusing to clean a path outside RUNNER_TEMP.'
+          }
+          if (Test-Path -LiteralPath $feedOutput) {
+            Remove-Item -LiteralPath $feedOutput -Recurse -Force
+          }
