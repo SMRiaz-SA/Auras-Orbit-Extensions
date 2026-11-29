@@ -4,7 +4,11 @@ Provider packages for AURAS ORBIT, distributed through a CloudStream-compatible 
 
 ## Install StreamplayForAuras
 
-Add this repository in Orbit:
+Add this repository in Orbit with the short link:
+
+`https://cutt.ly/aurasrepo`
+
+It redirects to the feed below. If you prefer to use the feed address directly, add:
 
 `https://raw.githubusercontent.com/SMRiaz-SA/Auras-Orbit-Extensions/builds/repo.json`
 
