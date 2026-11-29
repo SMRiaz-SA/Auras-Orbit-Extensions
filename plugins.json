@@ -1,0 +1,20 @@
+[
+  {
+    "url": "StreamplayForAuras.cs3",
+    "status": 1,
+    "version": 723,
+    "apiVersion": 1,
+    "name": "StreamplayForAuras",
+    "internalName": "StreamplayForAuras",
+    "authors": [
+      "Auras"
+    ],
+    "description": "AURAS adaptation of StreamPlay; 75 player sources. See the project README for upstream credit and package limits.",
+    "repositoryUrl": null,
+    "tvTypes": [],
+    "language": "en",
+    "iconUrl": null,
+    "fileSize": 2269327,
+    "fileHash": "sha256-dc9c7327267d80a01ade2298801c081d6492cbdd3e721dff47456763b8ee5bc9"
+  }
+]
