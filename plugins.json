@@ -2,19 +2,21 @@
   {
     "url": "StreamplayForAuras.cs3",
     "status": 1,
-    "version": 723,
+    "version": 727,
     "apiVersion": 1,
     "name": "StreamplayForAuras",
     "internalName": "StreamplayForAuras",
     "authors": [
+      "Phisher98",
+      "Hexated",
       "Auras"
     ],
-    "description": "AURAS adaptation of StreamPlay; 75 player sources. See the project README for upstream credit and package limits.",
+    "description": "AURAS adaptation of Phisher98 and Hexated's StreamPlay; 75 player sources.",
     "repositoryUrl": null,
     "tvTypes": [],
     "language": "en",
     "iconUrl": null,
-    "fileSize": 2269327,
-    "fileHash": "sha256-dc9c7327267d80a01ade2298801c081d6492cbdd3e721dff47456763b8ee5bc9"
+    "fileSize": 2270305,
+    "fileHash": "sha256-be855a80410ae70c8fbf675157e78d87399e7c2003518835506d168d8ce1f033"
   }
 ]
