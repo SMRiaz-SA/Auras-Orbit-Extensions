@@ -1,17 +1,22 @@
-# StreamplayForAuras v723 source snapshot
+# StreamplayForAuras v727 source snapshot
 
-This folder contains a reconstructed Smali source snapshot for the v723 package. The archive contains the complete 2,317-class Smali tree used for the packaged DEX, the package manifest, the pinned Smali 3.0.10 assembler, and a rebuild script.
-
-The original Kotlin source for the upstream binary was not available in this workspace. This snapshot is the Smali source used by the local v723 build; it is not the original Kotlin project.
+`StreamplayForAuras-v727-smali.zip` contains the complete 2,317-class Smali tree used to assemble the v727 DEX, the v727 manifest, the pinned Smali 3.0.10 assembler, and a rebuild script. The source tree is the corresponding reconstructed source for the published package; it is not the original upstream Kotlin project.
 
 ## Rebuild
 
-Extract `StreamplayForAuras-v723-smali.zip`, install Java, then run `pwsh ./build-v723.ps1` from the extracted folder. The script assembles the DEX, checks its SHA-256 against the recorded v723 DEX, and creates a CS3 archive containing `classes.dex` and `manifest.json`.
+Extract the archive, install Java, then run:
 
-Expected DEX SHA-256: `a8d8171f4c12d64412e38b2cd393a51d49ca1ac0d3f9242a1fb943db4fa0a307`.
+```powershell
+pwsh -NoProfile -File .\build-v727.ps1
+```
+
+The script checks the assembler SHA-256, assembles the DEX, verifies its SHA-256, and creates a CS3 archive containing exactly `classes.dex` and `manifest.json`. ZIP timestamps may cause a rebuilt archive hash to differ; the manifest and embedded DEX hashes are the reproducible checks.
+
+- Package version: 727
+- Manifest SHA-256: `91920a29da6c3f10fbbb78ca1184f9a13e6c010e36af0b180b5c9d0fd80f2c7b`
+- Embedded DEX SHA-256: `d63f52c7d82be774b7ae40c6268fb11b00678da7c679e1df18be6598380b24ae`
+- Source change from the v724 base: one register-clear repair in `com.phisher98.ProvidersListKt.providers()`; the full change and reproduction history are in the repository's troubleshooting notes.
 
 ## Provenance and license
 
-StreamplayForAuras is an AURAS adaptation of StreamPlay. The v723 package is based on the accepted AURAS v722 package and selectively incorporates StreamPlay v718 source changes. Original StreamPlay work is credited to Phisher98 and Hexated. See the repository's GPL-3.0 license and the upstream [Phisher extensions repository](https://github.com/phisher98/cloudstream-extensions-phisher).
-
-The published v723 archive SHA-256 is recorded in `../publish-input/metadata.json`. Repacking can produce a different archive SHA because ZIP metadata may vary; the script checks the embedded DEX hash.
+This AURAS adaptation is based on the StreamPlay v715 package, with selected upstream source handling and local player-source additions. Original StreamPlay work is credited to Phisher98 and Hexated. See the repository's GPL-3.0 license and the upstream [Phisher extensions repository](https://github.com/phisher98/cloudstream-extensions-phisher).

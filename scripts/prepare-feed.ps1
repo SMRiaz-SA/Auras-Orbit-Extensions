@@ -36,8 +36,8 @@ if ($Version -lt 1 -or $ExpectedHash -notmatch '^[0-9a-f]{64}$' -or
     $ExpectedSize -le 0 -or $ProviderCount -le 0 -or $CatalogRails -le 0) {
     throw 'Package metadata contains an invalid version, digest, size, provider count, or catalog rail count.'
 }
-if ($Version -eq 723 -and ($ProviderCount -ne 75 -or $CatalogRails -ne 15)) {
-    throw 'The pinned v723 release record must remain at 75 player sources and 15 catalog rails.'
+if ($Version -eq 727 -and ($ProviderCount -ne 75 -or $CatalogRails -ne 15)) {
+    throw 'The pinned v727 release record must contain 75 player sources and 15 catalog rails.'
 }
 
 $PackagePath = (Resolve-Path -LiteralPath $PackageFiles[0].FullName).Path
@@ -99,8 +99,8 @@ $Plugin = [ordered]@{
     apiVersion = 1
     name = 'StreamplayForAuras'
     internalName = 'StreamplayForAuras'
-    authors = @('Auras')
-    description = "AURAS adaptation of StreamPlay; $ProviderCount player sources. See the project README for upstream credit and package limits."
+    authors = @('Phisher98', 'Hexated', 'Auras')
+    description = "AURAS adaptation of Phisher98 and Hexated's StreamPlay; $ProviderCount player sources."
     repositoryUrl = $null
     tvTypes = @()
     language = 'en'

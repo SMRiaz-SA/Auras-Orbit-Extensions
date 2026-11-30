@@ -1,11 +1,15 @@
 {
   "plugin": "StreamplayForAuras",
-  "version": 723,
-  "source_format": "reconstructed Smali",
-  "smali_class_count": 2317,
-  "smali_version": "3.0.10",
+  "version": 727,
+  "archive_sha256": "be855a80410ae70c8fbf675157e78d87399e7c2003518835506d168d8ce1f033",
+  "package_size_bytes": 2270305,
+  "dex_sha256": "d63f52c7d82be774b7ae40c6268fb11b00678da7c679e1df18be6598380b24ae",
+  "manifest_sha256": "91920a29da6c3f10fbbb78ca1184f9a13e6c010e36af0b180b5c9d0fd80f2c7b",
   "smali_jar_sha256": "32fa0e88a6c397b3922201adf5f3e534fbaed5a663c71d0c558c3ddce0af844a",
-  "dex_sha256": "a8d8171f4c12d64412e38b2cd393a51d49ca1ac0d3f9242a1fb943db4fa0a307",
-  "package_sha256": "dc9c7327267d80a01ade2298801c081d6492cbdd3e721dff47456763b8ee5bc9",
-  "original_kotlin_source_available": false
+  "provider_count": 75,
+  "catalog_rails": 15,
+  "source_base": "StreamPlay v715 lineage, updated v724 package; v727 is the v725 repaired DEX with manifest version 727",
+  "changed_smali_classes": [
+    "com.phisher98.ProvidersListKt"
+  ]
 }

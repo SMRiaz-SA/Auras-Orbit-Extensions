@@ -1,14 +1,15 @@
 {
   "plugin": "StreamplayForAuras",
-  "version": 723,
-  "archive_sha256": "dc9c7327267d80a01ade2298801c081d6492cbdd3e721dff47456763b8ee5bc9",
-  "package_size_bytes": 2269327,
+  "version": 727,
+  "archive_sha256": "be855a80410ae70c8fbf675157e78d87399e7c2003518835506d168d8ce1f033",
+  "package_size_bytes": 2270305,
+  "dex_sha256": "d63f52c7d82be774b7ae40c6268fb11b00678da7c679e1df18be6598380b24ae",
+  "manifest_sha256": "91920a29da6c3f10fbbb78ca1184f9a13e6c010e36af0b180b5c9d0fd80f2c7b",
   "provider_count": 75,
   "catalog_rails": 15,
   "upstream_streamplay_version": 718,
   "accepted_base_version": 722,
-  "static_audit": "passed",
-  "orbit_enablement": "not tested",
-  "device_installation": "not tested",
-  "live_playback": "not tested"
+  "orbit_enablement": "passed on Orbit 1.0.0.14 phone emulator",
+  "runtime_playback": "one path passed: Stranger Things S1 E1 rendered; not an exhaustive provider sweep",
+  "physical_phone_or_tv_emulator": "not tested"
 }
