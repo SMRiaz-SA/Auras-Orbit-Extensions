@@ -1,15 +1,17 @@
 {
   "plugin": "StreamplayForAuras",
-  "version": 727,
-  "archive_sha256": "be855a80410ae70c8fbf675157e78d87399e7c2003518835506d168d8ce1f033",
-  "package_size_bytes": 2270305,
-  "dex_sha256": "d63f52c7d82be774b7ae40c6268fb11b00678da7c679e1df18be6598380b24ae",
-  "manifest_sha256": "91920a29da6c3f10fbbb78ca1184f9a13e6c010e36af0b180b5c9d0fd80f2c7b",
+  "version": 729,
+  "archive_sha256": "1ca03994c73f9d1fd7bf23abda05eb1b4a6f48f47f0977fac689ef1aaafa2e70",
+  "package_size_bytes": 2273385,
+  "dex_sha256": "5b1de21c7bca7a0b11e2b02609febf6cfeb3326595265d92f64a33950d21ae4d",
+  "manifest_sha256": "b62a6b7fef6721fe6677a118b062f715590a1d3e752d4bec7d3b4ed46b53cadf",
   "provider_count": 75,
   "catalog_rails": 15,
-  "upstream_streamplay_version": 718,
-  "accepted_base_version": 722,
-  "orbit_enablement": "passed on Orbit 1.0.0.14 phone emulator",
-  "runtime_playback": "one path passed: Stranger Things S1 E1 rendered; not an exhaustive provider sweep",
-  "physical_phone_or_tv_emulator": "not tested"
+  "upstream_streamplay_version": 719,
+  "accepted_base_version": 727,
+  "orbit_enablement": "passed on Orbit 1.0.0.14 TV emulator AurasOrbitPreviewTV, profile Settings_QA; plugin active",
+  "user_reported_status": "User reports v729 works well; specific playback title/device/scenarios were not supplied",
+  "runtime_playback": "not independently tested for v729 in this release record",
+  "physical_phone_tested": false,
+  "nonblocking_runtime_warning": "Android emitted a DEX checksum warning after StreamPlay registered; activation succeeded; cause not investigated"
 }

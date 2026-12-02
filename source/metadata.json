@@ -1,15 +1,32 @@
 {
   "plugin": "StreamplayForAuras",
-  "version": 727,
-  "archive_sha256": "be855a80410ae70c8fbf675157e78d87399e7c2003518835506d168d8ce1f033",
-  "package_size_bytes": 2270305,
-  "dex_sha256": "d63f52c7d82be774b7ae40c6268fb11b00678da7c679e1df18be6598380b24ae",
-  "manifest_sha256": "91920a29da6c3f10fbbb78ca1184f9a13e6c010e36af0b180b5c9d0fd80f2c7b",
+  "version": 729,
+  "archive_sha256": "1ca03994c73f9d1fd7bf23abda05eb1b4a6f48f47f0977fac689ef1aaafa2e70",
+  "package_size_bytes": 2273385,
+  "dex_sha256": "5b1de21c7bca7a0b11e2b02609febf6cfeb3326595265d92f64a33950d21ae4d",
+  "manifest_sha256": "b62a6b7fef6721fe6677a118b062f715590a1d3e752d4bec7d3b4ed46b53cadf",
   "smali_jar_sha256": "32fa0e88a6c397b3922201adf5f3e534fbaed5a663c71d0c558c3ddce0af844a",
+  "class_count": 2322,
   "provider_count": 75,
   "catalog_rails": 15,
-  "source_base": "StreamPlay v715 lineage, updated v724 package; v727 is the v725 repaired DEX with manifest version 727",
+  "base_version": 727,
+  "base_archive_sha256": "be855a80410ae70c8fbf675157e78d87399e7c2003518835506d168d8ce1f033",
+  "base_dex_sha256": "d63f52c7d82be774b7ae40c6268fb11b00678da7c679e1df18be6598380b24ae",
+  "upstream_streamplay_version": 719,
+  "upstream_archive_sha256": "cbe7af2fda9f6783d29b441481f604eaeae2a99647f8ffa2d1c4504870c71299",
+  "source_scope": "v719 domain-refresh closure and search-card media-type/person handling; preserved HomeCardYear mapping; v729 Orbit verifier register repair.",
   "changed_smali_classes": [
-    "com.phisher98.ProvidersListKt"
-  ]
+    "com.phisher98.StreamPlay",
+    "com.phisher98.StreamPlay$Companion",
+    "com.phisher98.StreamPlay$Companion$getDomains$1",
+    "com.phisher98.StreamPlay$Companion$downloadDomains$1",
+    "com.phisher98.StreamPlay$Companion$getDomains$lambda$1$$inlined$getKey$1",
+    "com.phisher98.StreamPlay$Companion$parseDomains$lambda$1$$inlined$tryParseJson$1",
+    "com.phisher98.StreamPlay$Companion$refreshDomainsInBackgroundOnce$1",
+    "com.phisher98.StreamPlay$$ExternalSyntheticLambda3"
+  ],
+  "orbit_enablement": "Passed on Orbit 1.0.0.14 TV emulator AurasOrbitPreviewTV, profile Settings_QA.",
+  "user_reported_status": "User reports v729 works well; specific playback title and device were not supplied.",
+  "playback_independently_tested": false,
+  "physical_phone_tested": false
 }

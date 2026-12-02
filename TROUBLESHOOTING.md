@@ -18,6 +18,10 @@ In v724, `ProvidersListKt.providers()` left the Driftly provider ID string in re
 
 One successful title confirms a working playback path, not the health of every source or rail. Record the provider resolver when visible and test other sources separately.
 
+## v728 failed Orbit enablement
+
+Orbit rejected v728 in `StreamPlay.<clinit>()` because the initializer reused a register holding the `apiMutex` object where the mutex factory expected a Boolean argument. v729 keeps the mutex result in a separate register. The v729 candidate passed the independent artifact audit and installed and enabled on Orbit 1.0.0.14 on the TV emulator. The user reports that v729 works well; no specific v729 playback title was supplied. Device logs also showed a non-blocking DEX checksum warning after registration, whose cause remains unknown.
+
 ## Publishing checks
 
 The feed workflow expects one package, matching metadata, and the exact two-entry CS3 archive (`classes.dex` and `manifest.json`). Run `scripts/prepare-feed.ps1` before pushing a package update to `main`; the manual **Publish plugin feed** workflow validates again before advancing `builds`. Never force-push the feed branch.

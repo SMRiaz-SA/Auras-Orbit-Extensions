@@ -8,6 +8,19 @@ param(
 
 $ErrorActionPreference = 'Stop'
 
+function Get-ZipEntrySha256 {
+    param([Parameter(Mandatory = $true)][System.IO.Compression.ZipArchiveEntry] $Entry)
+
+    $EntryStream = $Entry.Open()
+    $Sha = [System.Security.Cryptography.SHA256]::Create()
+    try {
+        [Convert]::ToHexString($Sha.ComputeHash($EntryStream)).ToLowerInvariant()
+    } finally {
+        $Sha.Dispose()
+        $EntryStream.Dispose()
+    }
+}
+
 if (-not (Test-Path -LiteralPath $PackageDirectory -PathType Container)) {
     throw "Package input directory not found: $PackageDirectory"
 }
@@ -21,7 +34,7 @@ if ($PackageFiles.Count -ne 1) {
 }
 
 $Metadata = Get-Content -LiteralPath $MetadataPath -Raw | ConvertFrom-Json
-foreach ($Field in @('version', 'archive_sha256', 'package_size_bytes', 'provider_count', 'catalog_rails')) {
+foreach ($Field in @('version', 'archive_sha256', 'package_size_bytes', 'dex_sha256', 'manifest_sha256', 'provider_count', 'catalog_rails')) {
     if ($null -eq $Metadata.PSObject.Properties[$Field]) {
         throw "Package metadata is missing the required field '$Field'."
     }
@@ -29,15 +42,18 @@ foreach ($Field in @('version', 'archive_sha256', 'package_size_bytes', 'provide
 
 $Version = [int]$Metadata.version
 $ExpectedHash = ([string]$Metadata.archive_sha256).ToLowerInvariant()
+$ExpectedDexHash = ([string]$Metadata.dex_sha256).ToLowerInvariant()
+$ExpectedManifestHash = ([string]$Metadata.manifest_sha256).ToLowerInvariant()
 $ExpectedSize = [long]$Metadata.package_size_bytes
 $ProviderCount = [int]$Metadata.provider_count
 $CatalogRails = [int]$Metadata.catalog_rails
 if ($Version -lt 1 -or $ExpectedHash -notmatch '^[0-9a-f]{64}$' -or
+    $ExpectedDexHash -notmatch '^[0-9a-f]{64}$' -or $ExpectedManifestHash -notmatch '^[0-9a-f]{64}$' -or
     $ExpectedSize -le 0 -or $ProviderCount -le 0 -or $CatalogRails -le 0) {
     throw 'Package metadata contains an invalid version, digest, size, provider count, or catalog rail count.'
 }
-if ($Version -eq 727 -and ($ProviderCount -ne 75 -or $CatalogRails -ne 15)) {
-    throw 'The pinned v727 release record must contain 75 player sources and 15 catalog rails.'
+if ($Version -eq 729 -and ($ProviderCount -ne 75 -or $CatalogRails -ne 15)) {
+    throw 'The pinned v729 release record must contain 75 player sources and 15 catalog rails.'
 }
 
 $PackagePath = (Resolve-Path -LiteralPath $PackageFiles[0].FullName).Path
@@ -58,6 +74,8 @@ try {
         throw 'The .cs3 archive must contain exactly classes.dex and manifest.json.'
     }
 
+    $ActualDexHash = Get-ZipEntrySha256 -Entry $Archive.GetEntry('classes.dex')
+    $ActualManifestHash = Get-ZipEntrySha256 -Entry $Archive.GetEntry('manifest.json')
     $ManifestEntry = $Archive.GetEntry('manifest.json')
     $Reader = [System.IO.StreamReader]::new($ManifestEntry.Open())
     try {
@@ -67,6 +85,13 @@ try {
     }
 } finally {
     $Archive.Dispose()
+}
+
+if ($ActualDexHash -cne $ExpectedDexHash) {
+    throw "Embedded DEX SHA-256 '$ActualDexHash' does not match metadata '$ExpectedDexHash'."
+}
+if ($ActualManifestHash -cne $ExpectedManifestHash) {
+    throw "Manifest SHA-256 '$ActualManifestHash' does not match metadata '$ExpectedManifestHash'."
 }
 
 if ($Manifest.name -cne 'StreamplayForAuras' -or
