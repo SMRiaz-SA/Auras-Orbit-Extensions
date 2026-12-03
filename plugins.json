@@ -2,7 +2,7 @@
   {
     "url": "StreamplayForAuras.cs3",
     "status": 1,
-    "version": 727,
+    "version": 729,
     "apiVersion": 1,
     "name": "StreamplayForAuras",
     "internalName": "StreamplayForAuras",
@@ -16,7 +16,7 @@
     "tvTypes": [],
     "language": "en",
     "iconUrl": null,
-    "fileSize": 2270305,
-    "fileHash": "sha256-be855a80410ae70c8fbf675157e78d87399e7c2003518835506d168d8ce1f033"
+    "fileSize": 2273385,
+    "fileHash": "sha256-1ca03994c73f9d1fd7bf23abda05eb1b4a6f48f47f0977fac689ef1aaafa2e70"
   }
 ]
