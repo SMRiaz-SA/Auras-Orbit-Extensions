@@ -2,7 +2,7 @@
   {
     "url": "StreamplayForAuras.cs3",
     "status": 1,
-    "version": 729,
+    "version": 733,
     "apiVersion": 1,
     "name": "StreamplayForAuras",
     "internalName": "StreamplayForAuras",
@@ -11,12 +11,12 @@
       "Hexated",
       "Auras"
     ],
-    "description": "AURAS adaptation of Phisher98 and Hexated's StreamPlay; 75 player sources.",
+    "description": "AURAS adaptation of Phisher98 and Hexated's StreamPlay; 72 player sources.",
     "repositoryUrl": null,
     "tvTypes": [],
     "language": "en",
     "iconUrl": null,
-    "fileSize": 2273385,
-    "fileHash": "sha256-1ca03994c73f9d1fd7bf23abda05eb1b4a6f48f47f0977fac689ef1aaafa2e70"
+    "fileSize": 2491684,
+    "fileHash": "sha256-053b2f5862dc526b502dd3cf500b5ee0d05408320e388dda093965eded39d7fd"
   }
 ]
