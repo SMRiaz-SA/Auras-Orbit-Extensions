@@ -14,24 +14,29 @@ It redirects to the feed below. The direct feed address is:
 
 The installable package and feed indexes are on the [`builds` branch](https://github.com/SMRiaz-SA/Auras-Orbit-Extensions/tree/builds). The `main` branch contains project documentation, the pinned publication package, corresponding Smali source, and the feed workflow.
 
-## Current package: v729
+## Current package: v733
 
-StreamplayForAuras v729 contains 75 player sources and 15 home catalog rails. It incorporates the selected StreamPlay v719 domain-refresh and search-card changes while preserving the Auras source registry, local source adapters, and rails. It also repairs the Orbit verifier failure found when enabling v728 by keeping the `apiMutex` value out of the register used for the Boolean mutex argument.
+StreamplayForAuras v733 is built from official Phisher StreamPlay v740. It retains the existing 15 Auras catalog rails and restores mixed Movie/Series catalog dispatch for the eight digital-service rows and Turkish Content. The official v740 provider registry and playback extractor remain intact: 72 provider registrations, with no Auras-added providers, handlers, or playback sources.
 
-- Package SHA-256: `1ca03994c73f9d1fd7bf23abda05eb1b4a6f48f47f0977fac689ef1aaafa2e70`
-- Package size: 2,273,385 bytes
-- Embedded DEX SHA-256: `5b1de21c7bca7a0b11e2b02609febf6cfeb3326595265d92f64a33950d21ae4d`
-- Manifest SHA-256: `b62a6b7fef6721fe6677a118b062f715590a1d3e752d4bec7d3b4ed46b53cadf`
-- Source snapshot: [`StreamplayForAuras-v729-smali.zip`](source/StreamplayForAuras-v729-smali.zip), with a pinned rebuild script and source metadata.
-- Source snapshot SHA-256: `f5259c4a1f0fc978bd1033007621c24c4f371c0de0d8d3b136f5c0cb1fe303cf`
+- Package SHA-256: `053b2f5862dc526b502dd3cf500b5ee0d05408320e388dda093965eded39d7fd`
+- Package size: 2,491,684 bytes
+- Embedded DEX SHA-256: `1be041e24de9dc832b05d5083725ff170e5f861c492725bcde87ca29091632b6`
+- Manifest SHA-256: `655da2c64c7b048a0e2f13566c8cbe21b8b192af80f9326ca2cd170d09adfa1e`
+- Official v740 input SHA-256: `da8e356855a70906bc98c5d2b0b52307fb2abb4ee7ccc44efb47753a0cc7bb71`
+- Source snapshot: [`StreamplayForAuras-v733-smali.zip`](source/StreamplayForAuras-v733-smali.zip), a complete reconstructed Smali snapshot with a pinned DEX rebuild script.
+- Runtime and static evidence: [v733 runtime report](metadata/v733-runtime-test.md), [v733 build record](metadata/v733-build-record.json), and [source metadata](source/metadata-v733.json).
 
-Orbit 1.0.0.14 installed and enabled v729 on the `AurasOrbitPreviewTV` emulator for profile `Settings_QA`. The user reports that v729 works well. A specific v729 playback title or path was not supplied, so this is not an exhaustive playback check. The device log also recorded a non-blocking DEX checksum warning after StreamPlay registered; its cause has not been investigated.
+Orbit 1.0.0.17 installed and enabled v733 on the `AurasOrbitPreviewTV` emulator in the existing `LocalRelease` profile. Home displayed Movie and Series cards in the service rows and Turkish Content. Existing profile selections were preserved; `StreamPlay-Anime` remains off by default for a fresh profile. This check covered catalog metadata only; playback was not tested.
+
+## Previous package: v729
+
+v729 was the prior canonical feed package. It used the selected StreamPlay v719 changes and Auras-added source adapters. Its package, source snapshot, and release records remain in the preceding commit and [`StreamplayForAuras-v729-smali.zip`](source/StreamplayForAuras-v729-smali.zip). The v733 update returns provider and playback-source behavior to the official v740 package while keeping the Auras catalog presentation.
 
 ## Upstream credit and source
 
 This is an independent AURAS adaptation of StreamPlay from [Phisher98's CloudStream extensions](https://github.com/phisher98/cloudstream-extensions-phisher). The upstream StreamPlay authors are **Phisher98 and Hexated**; this project is not endorsed by them.
 
-The package is based on the StreamPlay v715 artifact and selectively incorporates upstream source handling, including the v719 refresh. It also contains Auras-specific player-source adapters. The original upstream Kotlin project was not available here. The v729 Smali source snapshot corresponds to the candidate DEX and includes a rebuild script; it is reconstructed Smali, not the original Kotlin source. The project is licensed under GNU GPL version 3; see [`LICENSE`](LICENSE) and the source snapshot. The upstream repository also identifies its extensions as GPL-3.0-or-later.
+The v733 package is built from the official v740 CS3 artifact. Its Smali snapshot corresponds to the final DEX and includes a rebuild script; it is reconstructed Smali, not the original Kotlin source. The project is licensed under GNU GPL version 3; see [`LICENSE`](LICENSE) and the source snapshot. The upstream repository also identifies its extensions as GPL-3.0-or-later.
 
 ## Updating the feed
 

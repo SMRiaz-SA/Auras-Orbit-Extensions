@@ -1,0 +1,76 @@
+{
+  "plugin": "StreamplayForAuras",
+  "version": 733,
+  "package": {
+    "path": "publish-input/StreamplayForAuras-v733.cs3",
+    "sha256": "053b2f5862dc526b502dd3cf500b5ee0d05408320e388dda093965eded39d7fd",
+    "size_bytes": 2491684,
+    "dex_sha256": "1be041e24de9dc832b05d5083725ff170e5f861c492725bcde87ca29091632b6",
+    "manifest_sha256": "655da2c64c7b048a0e2f13566c8cbe21b8b192af80f9326ca2cd170d09adfa1e"
+  },
+  "upstream": {
+    "repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "streamplay_version": 740,
+    "archive_sha256": "da8e356855a70906bc98c5d2b0b52307fb2abb4ee7ccc44efb47753a0cc7bb71"
+  },
+  "catalog": {
+    "rail_count": 15,
+    "mixed_movie_tv_rail_count": 9,
+    "labels": [
+      "Popular Movies",
+      "Popular TV Shows",
+      "Airing Today TV Shows",
+      "Netflix",
+      "Amazon",
+      "Disney+",
+      "Hulu",
+      "Apple TV+",
+      "HBO",
+      "Paramount+",
+      "Peacock",
+      "Indian Movies",
+      "Indian Series",
+      "Pakistani Series",
+      "Turkish Content"
+    ]
+  },
+  "providers": {
+    "registration_count": 72,
+    "source": "Pinned official StreamPlay v740 package",
+    "registry_unchanged_from_upstream": true,
+    "playback_extractor_unchanged_from_upstream": true,
+    "auras_added_handlers": [],
+    "auras_added_playback_sources": []
+  },
+  "display_and_preferences": [
+    "Auras 15-rail catalog and current-date cutoffs retained",
+    "TMDb card year remains mapped from release_date or first_air_date",
+    "StreamPlay-Anime is off by default for a fresh profile; saved selections are preserved"
+  ],
+  "repair": {
+    "cause": "v731 restored mixed movie|tv route strings but retained v740's single-route dispatcher, so the nine mixed catalog rows had no matching handler.",
+    "implementation": "Dispatch only the existing mixed-route marker to a helper that fetches the requested Movie and TV page pair; keep unmarked routes on the official v740 loader.",
+    "pagination": "Return up to 40 results from the requested page pair and derive hasNext from both total_pages values.",
+    "register_fix": "The v733 helper call uses the verified {v3..v19} request window, places parser/continuation/mask/marker in v16/v17/v18/v19, and restores the continuation from v17."
+  },
+  "source_snapshot": {
+    "path": "source/StreamplayForAuras-v733-smali.zip",
+    "metadata_path": "source/metadata-v733.json",
+    "sha256": "f2f044897925ea878765dd97d54f646c57831882e38a12e16477eb17dded785d",
+    "size_bytes": 14765108,
+    "class_count": 2615,
+    "rebuild_script": "source/build-v733.ps1",
+    "smali_jar_sha256": "32fa0e88a6c397b3922201adf5f3e534fbaed5a663c71d0c558c3ddce0af844a"
+  },
+  "runtime": {
+    "orbit_version": "1.0.0.17",
+    "device": "AurasOrbitPreviewTV Android TV emulator (emulator-5554)",
+    "profile": "LocalRelease",
+    "installed_and_enabled": true,
+    "home_movie_and_series_cards_visible": true,
+    "existing_profile_preferences_preserved": true,
+    "playback_tested": false,
+    "details": "Movie and Series cards appeared in the service rows and Turkish Content; Popular Movies and Popular TV Shows also populated."
+  },
+  "release_method": "Commit pinned package, source snapshot, metadata, and docs to main; run the repository's manual Publish plugin feed workflow from main to fast-forward publish the feed on builds."
+}

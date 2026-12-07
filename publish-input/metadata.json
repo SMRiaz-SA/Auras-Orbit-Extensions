@@ -1,17 +1,14 @@
 {
   "plugin": "StreamplayForAuras",
-  "version": 729,
-  "archive_sha256": "1ca03994c73f9d1fd7bf23abda05eb1b4a6f48f47f0977fac689ef1aaafa2e70",
-  "package_size_bytes": 2273385,
-  "dex_sha256": "5b1de21c7bca7a0b11e2b02609febf6cfeb3326595265d92f64a33950d21ae4d",
-  "manifest_sha256": "b62a6b7fef6721fe6677a118b062f715590a1d3e752d4bec7d3b4ed46b53cadf",
-  "provider_count": 75,
+  "version": 733,
+  "archive_sha256": "053b2f5862dc526b502dd3cf500b5ee0d05408320e388dda093965eded39d7fd",
+  "package_size_bytes": 2491684,
+  "dex_sha256": "1be041e24de9dc832b05d5083725ff170e5f861c492725bcde87ca29091632b6",
+  "manifest_sha256": "655da2c64c7b048a0e2f13566c8cbe21b8b192af80f9326ca2cd170d09adfa1e",
+  "provider_count": 72,
   "catalog_rails": 15,
-  "upstream_streamplay_version": 719,
-  "accepted_base_version": 727,
-  "orbit_enablement": "passed on Orbit 1.0.0.14 TV emulator AurasOrbitPreviewTV, profile Settings_QA; plugin active",
-  "user_reported_status": "User reports v729 works well; specific playback title/device/scenarios were not supplied",
-  "runtime_playback": "not independently tested for v729 in this release record",
-  "physical_phone_tested": false,
-  "nonblocking_runtime_warning": "Android emitted a DEX checksum warning after StreamPlay registered; activation succeeded; cause not investigated"
+  "upstream_streamplay_version": 740,
+  "upstream_archive_sha256": "da8e356855a70906bc98c5d2b0b52307fb2abb4ee7ccc44efb47753a0cc7bb71",
+  "source_snapshot": "source/StreamplayForAuras-v733-smali.zip",
+  "runtime_test_record": "metadata/v733-runtime-test.md"
 }

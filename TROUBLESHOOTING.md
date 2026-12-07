@@ -22,6 +22,14 @@ One successful title confirms a working playback path, not the health of every s
 
 Orbit rejected v728 in `StreamPlay.<clinit>()` because the initializer reused a register holding the `apiMutex` object where the mutex factory expected a Boolean argument. v729 keeps the mutex result in a separate register. The v729 candidate passed the independent artifact audit and installed and enabled on Orbit 1.0.0.14 on the TV emulator. The user reports that v729 works well; no specific v729 playback title was supplied. Device logs also showed a non-blocking DEX checksum warning after registration, whose cause remains unknown.
 
+## v731 empty Movie/Series catalog rails
+
+The v731 package restored Auras routes containing both `movie` and `tv` endpoints but kept v740's single-route dispatcher. Netflix through Peacock and Turkish Content therefore did not reach a handler that split and requested both media types. This was a catalog dispatch mismatch, not a missing provider or playback source.
+
+v733 is built from the pinned official Phisher StreamPlay v740 package. It dispatches only the existing mixed-route markers to a helper that fetches the requested Movie and TV page pair, merges up to 40 cards, and follows both page counts. Unmarked routes still use the official v740 loader. The package retains the 15 Auras rails, official provider registry/extractor, saved profile preferences, TMDb card years, and the approved anime default. It adds no Auras provider or player source.
+
+Orbit 1.0.0.17 on the TV emulator showed Movie and Series cards in the service rails and Turkish Content after the v732-to-v733 update; saved profile selections remained. This confirms Home catalog metadata rendering only. Playback was not tested. See the [v733 runtime report](metadata/v733-runtime-test.md) and [build record](metadata/v733-build-record.json).
+
 ## Publishing checks
 
 The feed workflow expects one package, matching metadata, and the exact two-entry CS3 archive (`classes.dex` and `manifest.json`). Run `scripts/prepare-feed.ps1` before pushing a package update to `main`; the manual **Publish plugin feed** workflow validates again before advancing `builds`. Never force-push the feed branch.
