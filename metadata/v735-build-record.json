@@ -1,0 +1,88 @@
+{
+  "candidate": "StreamplayForAuras v735",
+  "state": "v735 package import installed on TV emulator and portable Orbit desktop profile; main and builds publication pending",
+  "created_local_date": "2026-12-12",
+  "upstream": {
+    "name": "Phisher StreamPlay",
+    "version": 746,
+    "repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "builds_branch": "https://github.com/phisher98/cloudstream-extensions-phisher/tree/builds",
+    "artifact_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
+    "artifact_commit": "1e101c94ef18c28b79d78dd48e2cd9523898960f",
+    "artifact_commit_url": "https://github.com/phisher98/cloudstream-extensions-phisher/commit/1e101c94ef18c28b79d78dd48e2cd9523898960f",
+    "archive_sha256": "6d405f1487cc95dc9d0ccebade29637a89fa7111f494ddebe4ebfcd6f74b0751",
+    "archive_size_bytes": 2470718,
+    "manifest_sha256": "199577f20f665cc68d3d62c5312bd174ef4b45b475ed880dbabfaf30603610f2",
+    "dex_sha256": "29ca7eedd0db5ebc74f48ae3bae7844bc0d4c6d64b5349cce13a7da55d51562c"
+  },
+  "reference": {
+    "previous_upstream_version": 745,
+    "previous_upstream_archive_sha256": "6b2df0ecc5152f456b0dd1552fe0af0f28b2cb86f7b1975f5d843ffd561bf3bc",
+    "previous_upstream_commit": "6b5f558ef1e0187de5cae7fef385a0cd418c0645",
+    "previous_auras_candidate_version": 734,
+    "previous_auras_source_sha256": "a1f77d03566421fc44f4e6275c672b6d938ca29380e57bac12b634af7666d4af"
+  },
+  "artifacts": {
+    "package": "source/build/StreamplayForAuras-v735.cs3",
+    "package_sha256": "1ee7bc3bba6c5a0b48c9c99f6fbee751f09c52d3351658b50cc9bb3476b01537",
+    "package_size_bytes": 2494509,
+    "embedded_dex_sha256": "97e29a6d187fcd85fe8e9775355b6172145269394a1203ce3697975cd0092d57",
+    "manifest_sha256": "cf1c3026935fd0bc46f1e9a995c8f38f7b7d396ff1b7c83ed8c5e1351f1bafda",
+    "source_archive": "source/StreamplayForAuras-v735-smali.zip",
+    "source_archive_sha256": "13a94dcc23a3208c879c898c86857dd83ac1de06258af5fe727b27b9903b154d",
+    "source_archive_size_bytes": 12866796,
+    "build_script": "source/build-v735.ps1",
+    "rebase_script": "StreamplayForAuras/variants/phisher-upstream-v746-20261212/scripts/prepare-v735.ps1"
+  },
+  "rea_and_static_comparison": {
+    "archive_integrity": "PASS; official v745, official v746, and local v735 archives opened and inventoried without integrity contradictions",
+    "official_v745_to_v746": "REA found the root archive, classes.dex, and manifest.json changed; no archive entries were added or removed",
+    "dex_source_diff": {
+      "v745_smali_classes": 2676,
+      "v746_smali_classes": 2689,
+      "upstream_changed_smali_classes": 467,
+      "upstream_added_smali_classes": 13,
+      "upstream_removed_smali_classes": 0
+    },
+    "auras_overlay": {
+      "customized_methods": 17,
+      "modified_classes": [
+        "com.phisher98.settings.StreamPlaySettingsScreenKt",
+        "com.phisher98.StreamPlay",
+        "com.phisher98.StreamPlayHomeSectionsKt",
+        "com.phisher98.StreamPlayPlugin"
+      ],
+      "added_classes": [
+        "com.auras.homeyear.HomeCardYear",
+        "com.phisher98.MixedCatalogMainPage",
+        "com.phisher98.MixedCatalogMainPage$1"
+      ],
+      "merge_rule": "Every overlaid method was byte-identical between official v745 and v746. Other v746 methods, classes, and the provider registry remain from the v746 base."
+    },
+    "final_dex_recomparison": "PASS; the built DEX was re-disassembled. Exactly 17 method bodies differ from v746 across the four Auras classes, three Auras helper classes are added, and no upstream classes are removed.",
+    "rea_evidence_bundle": "StreamplayForAuras/variants/phisher-upstream-v746-20261212/research/REA-v735-v746-evidence.json",
+    "synthetic_android_wrapper": "REA JADX inspection used a temporary analyst-created APK wrapper containing the v735 DEX and synthetic manifest; the wrapper is not a Phisher or Orbit package. It parsed 991 classes. The target was not executed."
+  },
+  "checks": {
+    "smali_assembler": "PASS; smali 3.0.10, API 21; assembled DEX matched the pinned SHA-256",
+    "source_builder": "PASS; build-v735.ps1 rebuilt the embedded DEX and created the CS3",
+    "package_entries": [
+      "classes.dex",
+      "manifest.json"
+    ],
+    "class_count": 2692,
+    "official_provider_registrations": 74,
+    "auras_catalog_rails": 15,
+    "install": "PASS; imported v735 on TV emulator and portable Orbit 1.0.0.18 Main profile; package SHA-256 matches pinned archive",
+    "runtime_catalog_check": "NOT RUN",
+    "playback_test": "NOT RUN",
+    "github_push": "PENDING",
+    "publication": "PENDING"
+  },
+  "scope": "The v746 official provider and playback code is the base. Auras changes only preserve the existing catalog presentation, mixed Movie+TV requests, home-card year, and fresh-profile defaults; no Auras provider, extractor, or playback source was added.",
+  "installation_evidence": {
+    "tv_emulator": "v735 package imported; no catalog or playback check recorded",
+    "portable_desktop": "Orbit 1.0.0.18 Main profile; v735 package imported; no catalog or playback check recorded",
+    "package_sha256": "1ee7bc3bba6c5a0b48c9c99f6fbee751f09c52d3351658b50cc9bb3476b01537"
+  }
+}

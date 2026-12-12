@@ -14,30 +14,28 @@ It redirects to the feed below. The direct feed address is:
 
 The installable package and feed indexes are on the [`builds` branch](https://github.com/SMRiaz-SA/Auras-Orbit-Extensions/tree/builds). The `main` branch contains project documentation, the pinned publication package, corresponding Smali source, and the feed workflow.
 
-## Current package: v733
+## Current release candidate: v735
 
-StreamplayForAuras v733 is built from official Phisher StreamPlay v740. It retains the existing 15 Auras catalog rails and restores mixed Movie/Series catalog dispatch for the eight digital-service rows and Turkish Content. The official v740 provider registry and playback extractor remain intact: 72 provider registrations, with no Auras-added providers, handlers, or playback sources.
+StreamplayForAuras v735 is a local adaptation of official Phisher StreamPlay v746. It keeps the 15 Auras rails and card presentation, while the provider registry and playback extractors come from the complete v746 package. No Auras provider, extractor, or playback source was added.
 
-- Package SHA-256: `053b2f5862dc526b502dd3cf500b5ee0d05408320e388dda093965eded39d7fd`
-- Package size: 2,491,684 bytes
-- Embedded DEX SHA-256: `1be041e24de9dc832b05d5083725ff170e5f861c492725bcde87ca29091632b6`
-- Manifest SHA-256: `655da2c64c7b048a0e2f13566c8cbe21b8b192af80f9326ca2cd170d09adfa1e`
-- Official v740 input SHA-256: `da8e356855a70906bc98c5d2b0b52307fb2abb4ee7ccc44efb47753a0cc7bb71`
-- Source snapshot: [`StreamplayForAuras-v733-smali.zip`](source/StreamplayForAuras-v733-smali.zip), a complete reconstructed Smali snapshot with a pinned DEX rebuild script.
-- Runtime and static evidence: [v733 runtime report](metadata/v733-runtime-test.md), [v733 build record](metadata/v733-build-record.json), and [source metadata](source/metadata-v733.json).
+- Pinned publication package: [`StreamplayForAuras-v735.cs3`](publish-input/StreamplayForAuras-v735.cs3), SHA-256 `1ee7bc3bba6c5a0b48c9c99f6fbee751f09c52d3351658b50cc9bb3476b01537`
+- Upstream v746 SHA-256: `6d405f1487cc95dc9d0ccebade29637a89fa7111f494ddebe4ebfcd6f74b0751`; the exact artifact is pinned to [Phisher build commit `1e101c94`](https://github.com/phisher98/cloudstream-extensions-phisher/commit/1e101c94ef18c28b79d78dd48e2cd9523898960f).
+- REA and static comparison found 467 changed upstream classes and 13 upstream class additions between v745 and v746. The Auras overlay carries 17 reviewed method bodies across four classes and three Auras helper classes; none of those methods changed upstream between v745 and v746.
+- The package was installed on the TV emulator and portable Orbit 1.0.0.18 desktop profile. This confirms package import only; catalog behavior and playback have not been tested for v735. See the [v735 installation report](metadata/v735-runtime-test.md), [build record](metadata/v735-build-record.json), and [source metadata](source/metadata-v735.json).
 
-Orbit 1.0.0.17 installed and enabled v733 on the `AurasOrbitPreviewTV` emulator in the existing `LocalRelease` profile. Home displayed Movie and Series cards in the service rows and Turkish Content. Existing profile selections were preserved; `StreamPlay-Anime` remains off by default for a fresh profile. This check covered catalog metadata only; playback was not tested.
+The `main` branch stores the pinned package, source, and release records. The manual **Publish plugin feed** workflow validates the package and publishes the installable feed to `builds`.
 
-## Previous package: v729
+## Previous release: v733
 
-v729 was the prior canonical feed package. It used the selected StreamPlay v719 changes and Auras-added source adapters. Its package, source snapshot, and release records remain in the preceding commit and [`StreamplayForAuras-v729-smali.zip`](source/StreamplayForAuras-v729-smali.zip). The v733 update returns provider and playback-source behavior to the official v740 package while keeping the Auras catalog presentation.
+v733 was the previous official-provider adaptation, based on Phisher StreamPlay v740. Its installation and catalog findings remain in the [v733 runtime report](metadata/v733-runtime-test.md) and [build record](metadata/v733-build-record.json). Earlier source snapshots have been removed from the current source tree; the [v733 release commit](https://github.com/SMRiaz-SA/Auras-Orbit-Extensions/commit/119226d) retains its package and source archive.
+## Earlier Auras source release: v729
 
+v729 used selected StreamPlay v719 updates and Auras-added source adapters. Its historical package and source remain in the [release history](https://github.com/SMRiaz-SA/Auras-Orbit-Extensions/commits/main/). v733 returned provider and playback behavior to official StreamPlay v740; v735 uses the official v746 provider registry and playback code.
 ## Upstream credit and source
 
 This is an independent AURAS adaptation of StreamPlay from [Phisher98's CloudStream extensions](https://github.com/phisher98/cloudstream-extensions-phisher). The upstream StreamPlay authors are **Phisher98 and Hexated**; this project is not endorsed by them.
 
-The v733 package is built from the official v740 CS3 artifact. Its Smali snapshot corresponds to the final DEX and includes a rebuild script; it is reconstructed Smali, not the original Kotlin source. The project is licensed under GNU GPL version 3; see [`LICENSE`](LICENSE) and the source snapshot. The upstream repository also identifies its extensions as GPL-3.0-or-later.
-
+The v735 package is built from the official v746 CS3 artifact. Its reconstructed Smali snapshot corresponds to the final DEX and includes a pinned rebuild script; it is not the original Kotlin source. The project is licensed under GNU GPL version 3; see [LICENSE](LICENSE) and the current source snapshot. The upstream repository also identifies its extensions as GPL-3.0-or-later.
 ## Updating the feed
 
 The project follows the useful split used by Phisher's repository: source and release records stay on `main`, and the installable feed is published to `builds`. Phisher's public repository feed is also served from its [`builds` branch](https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json).

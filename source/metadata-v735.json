@@ -1,0 +1,98 @@
+{
+  "plugin": "StreamplayForAuras",
+  "version": 735,
+  "state": "installed on TV emulator and portable Orbit desktop profile; publication pending",
+  "upstream": {
+    "name": "Phisher StreamPlay",
+    "version": 746,
+    "archive_sha256": "6d405f1487cc95dc9d0ccebade29637a89fa7111f494ddebe4ebfcd6f74b0751",
+    "archive_size_bytes": 2470718,
+    "build_commit": "1e101c94ef18c28b79d78dd48e2cd9523898960f",
+    "build_commit_url": "https://github.com/phisher98/cloudstream-extensions-phisher/commit/1e101c94ef18c28b79d78dd48e2cd9523898960f",
+    "official_builds_url": "https://github.com/phisher98/cloudstream-extensions-phisher/tree/builds",
+    "package_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3"
+  },
+  "comparison": {
+    "reference_version": 745,
+    "reference_archive_sha256": "6b2df0ecc5152f456b0dd1552fe0af0f28b2cb86f7b1975f5d843ffd561bf3bc",
+    "reference_commit": "6b5f558ef1e0187de5cae7fef385a0cd418c0645",
+    "custom_source_version": 734,
+    "custom_source_archive_sha256": "a1f77d03566421fc44f4e6275c672b6d938ca29380e57bac12b634af7666d4af",
+    "upstream_file_changes": 467,
+    "upstream_class_additions": 13,
+    "upstream_added_class_paths": [
+      "com/phisher98/extractors/hosts/Abyass",
+      "com/phisher98/extractors/hosts/Abyass$AbyssResponse",
+      "com/phisher98/extractors/hosts/Abyass$AbyssResult",
+      "com/phisher98/extractors/hosts/Abyass$AbyssSource",
+      "com/phisher98/extractors/hosts/Abyass$AbyssSource$$ExternalSyntheticBackport0",
+      "com/phisher98/extractors/hosts/Abyass$getUrl$1",
+      "com/phisher98/extractors/hosts/Abyass$getUrl$3$1",
+      "com/phisher98/extractors/hosts/AbyssPlayer",
+      "com/phisher98/extractors/hosts/Bysekoze",
+      "com/phisher98/extractors/hosts/Nuvorel",
+      "com/phisher98/extractors/hosts/StreamRubyHost",
+      "com/phisher98/extractors/hosts/StreamRubyHost$getUrl$1",
+      "com/phisher98/FlixCloud$getUrl$2$1$1"
+    ],
+    "upstream_class_removals": 0,
+    "auras_method_overlays": 17,
+    "auras_method_overlay_manifest": [
+      "com\\phisher98\\settings\\StreamPlaySettingsScreenKt.smali :: private static final FeaturesScreen(Landroid/content/SharedPreferences;Landroidx/compose/runtime/Composer;I)V",
+      "com\\phisher98\\StreamPlay.smali :: public getMainPage(ILcom/lagradost/cloudstream3/MainPageRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;",
+      "com\\phisher98\\StreamPlay.smali :: static final toSearchResponse$lambda$0(Lcom/phisher98/StreamPlay;Lcom/phisher98/StreamPlay$Media;Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/String;Lcom/lagradost/cloudstream3/MovieSearchResponse;)Lkotlin/Unit;",
+      "com\\phisher98\\StreamPlayHomeSectionsKt.smali :: static constructor <clinit>()V",
+      "com\\phisher98\\StreamPlayHomeSectionsKt.smali :: static final HOME_SECTIONS$lambda$4(Ljava/lang/String;Lcom/phisher98/TmdbDate;)Ljava/lang/String;",
+      "com\\phisher98\\StreamPlayHomeSectionsKt.smali :: static final HOME_SECTIONS$lambda$5(Ljava/lang/String;Lcom/phisher98/TmdbDate;)Ljava/lang/String;",
+      "com\\phisher98\\StreamPlayHomeSectionsKt.smali :: static final HOME_SECTIONS$lambda$6(Ljava/lang/String;Lcom/phisher98/TmdbDate;)Ljava/lang/String;",
+      "com\\phisher98\\StreamPlayHomeSectionsKt.smali :: static final HOME_SECTIONS$lambda$7(Ljava/lang/String;Lcom/phisher98/TmdbDate;)Ljava/lang/String;",
+      "com\\phisher98\\StreamPlayHomeSectionsKt.smali :: static final HOME_SECTIONS$lambda$8(Ljava/lang/String;Lcom/phisher98/TmdbDate;)Ljava/lang/String;",
+      "com\\phisher98\\StreamPlayHomeSectionsKt.smali :: static final HOME_SECTIONS$lambda$9(Ljava/lang/String;Lcom/phisher98/TmdbDate;)Ljava/lang/String;",
+      "com\\phisher98\\StreamPlayHomeSectionsKt.smali :: static final HOME_SECTIONS$lambda$10(Ljava/lang/String;Lcom/phisher98/TmdbDate;)Ljava/lang/String;",
+      "com\\phisher98\\StreamPlayHomeSectionsKt.smali :: static final HOME_SECTIONS$lambda$11(Ljava/lang/String;Lcom/phisher98/TmdbDate;)Ljava/lang/String;",
+      "com\\phisher98\\StreamPlayHomeSectionsKt.smali :: static final HOME_SECTIONS$lambda$12(Ljava/lang/String;Lcom/phisher98/TmdbDate;)Ljava/lang/String;",
+      "com\\phisher98\\StreamPlayHomeSectionsKt.smali :: static final HOME_SECTIONS$lambda$13(Ljava/lang/String;Lcom/phisher98/TmdbDate;)Ljava/lang/String;",
+      "com\\phisher98\\StreamPlayHomeSectionsKt.smali :: static final HOME_SECTIONS$lambda$14(Ljava/lang/String;Lcom/phisher98/TmdbDate;)Ljava/lang/String;",
+      "com\\phisher98\\StreamPlayHomeSectionsKt.smali :: static final HOME_SECTIONS$lambda$15(Ljava/lang/String;Lcom/phisher98/TmdbDate;)Ljava/lang/String;",
+      "com\\phisher98\\StreamPlayPlugin.smali :: private final declared-synchronized applySources(Landroid/content/SharedPreferences;Ljava/util/List;)V"
+    ],
+    "auras_modified_classes": [
+      "com\\phisher98\\settings\\StreamPlaySettingsScreenKt.smali",
+      "com\\phisher98\\StreamPlay.smali",
+      "com\\phisher98\\StreamPlayHomeSectionsKt.smali",
+      "com\\phisher98\\StreamPlayPlugin.smali"
+    ],
+    "auras_added_classes": [
+      "com\\auras\\homeyear\\HomeCardYear.smali",
+      "com\\phisher98\\MixedCatalogMainPage.smali",
+      "com\\phisher98\\MixedCatalogMainPage$1.smali"
+    ]
+  },
+  "artifacts": {
+    "build_script": "source/build-v735.ps1",
+    "source_archive": "source/StreamplayForAuras-v735-smali.zip",
+    "source_archive_sha256": "13a94dcc23a3208c879c898c86857dd83ac1de06258af5fe727b27b9903b154d",
+    "source_archive_size_bytes": 12866796,
+    "package": "source/build/StreamplayForAuras-v735.cs3",
+    "package_sha256": "1ee7bc3bba6c5a0b48c9c99f6fbee751f09c52d3351658b50cc9bb3476b01537",
+    "package_size_bytes": 2494509,
+    "package_manifest_sha256": "cf1c3026935fd0bc46f1e9a995c8f38f7b7d396ff1b7c83ed8c5e1351f1bafda"
+  },
+  "checks": {
+    "dex_sha256": "97e29a6d187fcd85fe8e9775355b6172145269394a1203ce3697975cd0092d57",
+    "manifest_sha256": "cf1c3026935fd0bc46f1e9a995c8f38f7b7d396ff1b7c83ed8c5e1351f1bafda",
+    "class_count": 2692,
+    "provider_count": 74,
+    "rails": 15,
+    "smali_assembly": "PASS; Smali 3.0.10, API 21",
+    "rea_archive_comparison": "PASS; v745 and v746 CS3 inventories complete; only classes.dex and manifest.json changed",
+    "rea_method_comparison": "PASS; all 17 Auras-overlaid methods unchanged upstream from v745 to v746",
+    "final_dex_recomparison": "PASS; after building and re-disassembling v735, exactly 17 method bodies differ from v746 across the four Auras classes, three Auras helpers are added, and no upstream classes are removed",
+    "rea_evidence_bundle": "StreamplayForAuras/variants/phisher-upstream-v746-20261212/research/REA-v735-v746-evidence.json",
+    "build_package": "PASS; source snapshot rebuilt the pinned DEX and produced a CS3 with exactly classes.dex and manifest.json",
+    "install": "PASS; package import confirmed on TV emulator and Orbit 1.0.0.18 Main desktop profile",
+    "runtime_test": "NOT RUN; catalog behavior and playback not verified",
+    "publish": "PENDING"
+  },
+  "scope": "All provider/source behavior is from official Phisher StreamPlay v746. Auras customizations are limited to display/catalog selection, mixed Movie+TV requests, card year, and first-profile defaults."
+}

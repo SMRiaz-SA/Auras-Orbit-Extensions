@@ -1,14 +1,15 @@
 {
   "plugin": "StreamplayForAuras",
-  "version": 733,
-  "archive_sha256": "053b2f5862dc526b502dd3cf500b5ee0d05408320e388dda093965eded39d7fd",
-  "package_size_bytes": 2491684,
-  "dex_sha256": "1be041e24de9dc832b05d5083725ff170e5f861c492725bcde87ca29091632b6",
-  "manifest_sha256": "655da2c64c7b048a0e2f13566c8cbe21b8b192af80f9326ca2cd170d09adfa1e",
-  "provider_count": 72,
+  "version": 735,
+  "archive_sha256": "1ee7bc3bba6c5a0b48c9c99f6fbee751f09c52d3351658b50cc9bb3476b01537",
+  "package_size_bytes": 2494509,
+  "dex_sha256": "97e29a6d187fcd85fe8e9775355b6172145269394a1203ce3697975cd0092d57",
+  "manifest_sha256": "cf1c3026935fd0bc46f1e9a995c8f38f7b7d396ff1b7c83ed8c5e1351f1bafda",
+  "provider_count": 74,
   "catalog_rails": 15,
-  "upstream_streamplay_version": 740,
-  "upstream_archive_sha256": "da8e356855a70906bc98c5d2b0b52307fb2abb4ee7ccc44efb47753a0cc7bb71",
-  "source_snapshot": "source/StreamplayForAuras-v733-smali.zip",
-  "runtime_test_record": "metadata/v733-runtime-test.md"
+  "upstream_streamplay_version": 746,
+  "upstream_archive_sha256": "6d405f1487cc95dc9d0ccebade29637a89fa7111f494ddebe4ebfcd6f74b0751",
+  "upstream_commit": "1e101c94ef18c28b79d78dd48e2cd9523898960f",
+  "source_snapshot": "source/StreamplayForAuras-v735-smali.zip",
+  "runtime_test_record": "metadata/v735-runtime-test.md"
 }
