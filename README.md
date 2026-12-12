@@ -14,7 +14,7 @@ It redirects to the feed below. The direct feed address is:
 
 The installable package and feed indexes are on the [`builds` branch](https://github.com/SMRiaz-SA/Auras-Orbit-Extensions/tree/builds). The `main` branch contains project documentation, the pinned publication package, corresponding Smali source, and the feed workflow.
 
-## Current release candidate: v735
+## Current package: v735
 
 StreamplayForAuras v735 is a local adaptation of official Phisher StreamPlay v746. It keeps the 15 Auras rails and card presentation, while the provider registry and playback extractors come from the complete v746 package. No Auras provider, extractor, or playback source was added.
 

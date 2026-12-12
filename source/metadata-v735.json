@@ -1,7 +1,7 @@
 {
   "plugin": "StreamplayForAuras",
   "version": 735,
-  "state": "installed on TV emulator and portable Orbit desktop profile; publication pending",
+  "state": "published to GitHub main and builds; imported on TV emulator and portable Orbit desktop; playback and catalog not tested",
   "upstream": {
     "name": "Phisher StreamPlay",
     "version": 746,
@@ -92,7 +92,12 @@
     "build_package": "PASS; source snapshot rebuilt the pinned DEX and produced a CS3 with exactly classes.dex and manifest.json",
     "install": "PASS; package import confirmed on TV emulator and Orbit 1.0.0.18 Main desktop profile",
     "runtime_test": "NOT RUN; catalog behavior and playback not verified",
-    "publish": "PENDING"
+    "publish": "PASS; feed workflow run 48965913931; builds commit c77d036ee80fddba1b2eb8421beae48efee1951f"
   },
-  "scope": "All provider/source behavior is from official Phisher StreamPlay v746. Auras customizations are limited to display/catalog selection, mixed Movie+TV requests, card year, and first-profile defaults."
+  "scope": "All provider/source behavior is from official Phisher StreamPlay v746. Auras customizations are limited to display/catalog selection, mixed Movie+TV requests, card year, and first-profile defaults.",
+  "published_feed": {
+    "branch": "builds",
+    "commit": "c77d036ee80fddba1b2eb8421beae48efee1951f",
+    "package_sha256": "1ee7bc3bba6c5a0b48c9c99f6fbee751f09c52d3351658b50cc9bb3476b01537"
+  }
 }

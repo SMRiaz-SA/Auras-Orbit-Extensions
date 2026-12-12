@@ -1,6 +1,6 @@
 {
   "candidate": "StreamplayForAuras v735",
-  "state": "v735 package import installed on TV emulator and portable Orbit desktop profile; main and builds publication pending",
+  "state": "Published to main and builds; package import confirmed on TV emulator and portable desktop; catalog and playback not tested",
   "created_local_date": "2026-12-12",
   "upstream": {
     "name": "Phisher StreamPlay",
@@ -76,13 +76,19 @@
     "install": "PASS; imported v735 on TV emulator and portable Orbit 1.0.0.18 Main profile; package SHA-256 matches pinned archive",
     "runtime_catalog_check": "NOT RUN",
     "playback_test": "NOT RUN",
-    "github_push": "PENDING",
-    "publication": "PENDING"
+    "github_push": "PASS; main release commit 26cf6f0ced28a13525139f8270cb61ac64e3df86",
+    "publication": "PASS; workflow run 48965913931 published builds commit c77d036ee80fddba1b2eb8421beae48efee1951f; served package SHA-256 matched"
   },
   "scope": "The v746 official provider and playback code is the base. Auras changes only preserve the existing catalog presentation, mixed Movie+TV requests, home-card year, and fresh-profile defaults; no Auras provider, extractor, or playback source was added.",
   "installation_evidence": {
     "tv_emulator": "v735 package imported; no catalog or playback check recorded",
     "portable_desktop": "Orbit 1.0.0.18 Main profile; v735 package imported; no catalog or playback check recorded",
     "package_sha256": "1ee7bc3bba6c5a0b48c9c99f6fbee751f09c52d3351658b50cc9bb3476b01537"
+  },
+  "publication_evidence": {
+    "workflow_run": "https://github.com/SMRiaz-SA/Auras-Orbit-Extensions/actions/runs/48965913931",
+    "main_commit": "26cf6f0ced28a13525139f8270cb61ac64e3df86",
+    "builds_commit": "c77d036ee80fddba1b2eb8421beae48efee1951f",
+    "feed_package_sha256": "1ee7bc3bba6c5a0b48c9c99f6fbee751f09c52d3351658b50cc9bb3476b01537"
   }
 }
