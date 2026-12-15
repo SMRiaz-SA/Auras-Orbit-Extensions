@@ -1,6 +1,6 @@
 [CmdletBinding()]
 param(
-    [string] $OutputPath = (Join-Path $PSScriptRoot 'build\StreamplayForAuras-v735.cs3')
+    [string] $OutputPath = (Join-Path $PSScriptRoot 'build\StreamplayForAuras-v739.cs3')
 )
 
 $ErrorActionPreference = 'Stop'
@@ -12,9 +12,9 @@ $ExtractRoot = $null
 $BuildRoot = $null
 $SourceRoot = [IO.Path]::GetFullPath($PSScriptRoot)
 if (-not (Test-Path -LiteralPath (Join-Path $SourceRoot 'smali'))) {
-    $SourceArchive = Join-Path $PSScriptRoot 'StreamplayForAuras-v735-smali.zip'
+    $SourceArchive = Join-Path $PSScriptRoot 'StreamplayForAuras-v739-smali.zip'
     if (-not (Test-Path -LiteralPath $SourceArchive)) { throw "Source archive is missing: $SourceArchive" }
-    $ExtractRoot = [IO.Path]::GetFullPath((Join-Path $TempParent "streamplay-v735-source-$([Guid]::NewGuid().ToString('N'))"))
+    $ExtractRoot = [IO.Path]::GetFullPath((Join-Path $TempParent "streamplay-v739-source-$([Guid]::NewGuid().ToString('N'))"))
     if (-not $ExtractRoot.StartsWith($TempParent, [StringComparison]::OrdinalIgnoreCase)) { throw 'Source extraction path escaped the temporary directory.' }
     [IO.Compression.ZipFile]::ExtractToDirectory($SourceArchive, $ExtractRoot)
     $SourceRoot = $ExtractRoot
@@ -25,24 +25,24 @@ $SmaliRoot = Join-Path $SourceRoot 'smali'
 $ManifestPath = Join-Path $SourceRoot 'manifest.json'
 $MetadataPath = Join-Path $SourceRoot 'metadata.json'
 foreach ($RequiredPath in @($SmaliJar, $SmaliRoot, $ManifestPath, $MetadataPath)) {
-    if (-not (Test-Path -LiteralPath $RequiredPath)) { throw "Required v735 source input is missing: $RequiredPath" }
+    if (-not (Test-Path -LiteralPath $RequiredPath)) { throw "Required v739 source input is missing: $RequiredPath" }
 }
 if (-not (Get-Command java -ErrorAction SilentlyContinue)) { throw 'Java is required on PATH.' }
 
 $Metadata = Get-Content -LiteralPath $MetadataPath -Raw | ConvertFrom-Json
 $Manifest = Get-Content -LiteralPath $ManifestPath -Raw | ConvertFrom-Json
-if ([int]$Metadata.version -ne 735 -or [int]$Manifest.version -ne 735 -or
+if ([int]$Metadata.version -ne 739 -or [int]$Manifest.version -ne 739 -or
     $Manifest.name -cne 'StreamplayForAuras' -or
     $Manifest.pluginClassName -cne 'com.phisher98.StreamPlayPlugin' -or
-    $Manifest.requiresResources -ne $false) { throw 'Source metadata or plugin manifest does not identify StreamplayForAuras v735.' }
+    $Manifest.requiresResources -ne $false) { throw 'Source metadata or plugin manifest does not identify StreamplayForAuras v739.' }
 $ManifestHash = (Get-FileHash -LiteralPath $ManifestPath -Algorithm SHA256).Hash.ToLowerInvariant()
-if ($ManifestHash -cne $Metadata.manifest_sha256) { throw 'Plugin manifest hash does not match v735 source metadata.' }
+if ($ManifestHash -cne $Metadata.manifest_sha256) { throw 'Plugin manifest hash does not match v739 source metadata.' }
 $JarHash = (Get-FileHash -LiteralPath $SmaliJar -Algorithm SHA256).Hash.ToLowerInvariant()
-if ($JarHash -cne $Metadata.smali_jar_sha256) { throw 'Smali assembler hash does not match v735 source metadata.' }
+if ($JarHash -cne $Metadata.smali_jar_sha256) { throw 'Smali assembler hash does not match v739 source metadata.' }
 $ClassCount = @(Get-ChildItem -LiteralPath $SmaliRoot -Filter '*.smali' -Recurse -File).Count
 if ($ClassCount -ne [int]$Metadata.class_count) { throw "Expected $($Metadata.class_count) Smali classes; found $ClassCount." }
 
-$BuildRoot = [IO.Path]::GetFullPath((Join-Path $TempParent "streamplay-v735-build-$([Guid]::NewGuid().ToString('N'))"))
+$BuildRoot = [IO.Path]::GetFullPath((Join-Path $TempParent "streamplay-v739-build-$([Guid]::NewGuid().ToString('N'))"))
 if (-not $BuildRoot.StartsWith($TempParent, [StringComparison]::OrdinalIgnoreCase)) { throw 'Temporary build path escaped the Windows temporary directory.' }
 New-Item -ItemType Directory -Path $BuildRoot | Out-Null
 try {
@@ -62,6 +62,7 @@ try {
             foreach ($Name in @('classes.dex', 'manifest.json')) {
                 $SourcePath = if ($Name -eq 'classes.dex') { $DexPath } else { $ManifestPath }
                 $Entry = $Archive.CreateEntry($Name, [IO.Compression.CompressionLevel]::Optimal)
+                $Entry.LastWriteTime = [DateTimeOffset]::new(2000, 1, 1, 0, 0, 0, [TimeSpan]::Zero)
                 $EntryStream = $Entry.Open()
                 try {
                     $InputStream = [IO.File]::OpenRead($SourcePath)
@@ -74,7 +75,7 @@ try {
     $Package = [IO.Compression.ZipFile]::OpenRead($ResolvedOutput)
     try {
         $Entries = @($Package.Entries | ForEach-Object FullName | Sort-Object)
-        if (($Entries -join '|') -cne 'classes.dex|manifest.json') { throw 'The v735 package must contain exactly classes.dex and manifest.json.' }
+        if (($Entries -join '|') -cne 'classes.dex|manifest.json') { throw 'The v739 package must contain exactly classes.dex and manifest.json.' }
     } finally { $Package.Dispose() }
     $PackageHash = (Get-FileHash -LiteralPath $ResolvedOutput -Algorithm SHA256).Hash.ToLowerInvariant()
     "Package: $ResolvedOutput"

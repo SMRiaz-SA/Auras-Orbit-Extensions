@@ -1,7 +1,11 @@
 # StreamplayForAuras source
 
-This directory contains source material for the current StreamplayForAuras release.
+The current release includes a reconstructed Smali source snapshot, its assembler and a PowerShell build script. Java and PowerShell are required.
 
-Orbit users can install the extension from the repository URL in the [main README](../README.md). The source files here are not needed for installation.
+From this directory, run
 
-For upstream credits and licensing, see the main README and [LICENSE](../LICENSE).
+```powershell
+pwsh -NoProfile -File .\build-v739.ps1
+```
+
+The script verifies the source metadata and builds the CS3 package. Orbit users can install from the repository URL in the [main README](../README.md).

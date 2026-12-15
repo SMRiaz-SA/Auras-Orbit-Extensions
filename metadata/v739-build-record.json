@@ -1,0 +1,32 @@
+{
+  "plugin": "StreamplayForAuras",
+  "version": 739,
+  "release_date": "2026-12-15",
+  "upstream": {
+    "name": "Phisher StreamPlay",
+    "version": 752,
+    "build_commit": "fe94c7f4116b42fe4a6044dd39131d9ab2f96bc4",
+    "archive_sha256": "2dfb74535d280b5ec43d84c16202cdb38c52f1ab8cc1e1cca2538077a1396ede",
+    "builds_url": "https://github.com/phisher98/cloudstream-extensions-phisher/tree/builds"
+  },
+  "artifacts": {
+    "package": "publish-input/StreamplayForAuras-v739.cs3",
+    "package_sha256": "99f794adfa9ff23781ba74c6dbc99f3e8b2d086d2c80de70046aa4b89e816a92",
+    "package_size_bytes": 2392899,
+    "dex_sha256": "23b577238f176098411165b3ffd02ab9d7b01d12b70517fc290fd5aa14e5c5ec",
+    "manifest_sha256": "a10f34904e3b28197f57e4b1b99f832894aaf83da3bd0420547b34c83507be0f",
+    "source_archive": "source/StreamplayForAuras-v739-smali.zip",
+    "source_archive_sha256": "b3c785b377956ea2ab9367b32e6e69a1ab39599bddf97263ae49c92b91790428",
+    "build_script": "source/build-v739.ps1",
+    "class_count": 2586
+  },
+  "scope": "Existing Auras home rails, mixed movie and series cards, year and defaults retained. Optional details enrichment failures are handled without cancelling primary details. Provider and playback code follows upstream v752.",
+  "checks": {
+    "archive_and_source": "Passed",
+    "source_rebuild": "Passed, byte-identical package",
+    "tv_install": "Passed on Orbit 1.0.0.22",
+    "catalog": "15 of 15 content rail grids opened with cards",
+    "playback": "Sampled. The Murder of JonBenét Ramsey and Grifters rendered video; Grifters content match unverified. Paper Tiger rendered a possible advertisement. Bad Day and Proxies remained preparing within the test window."
+  },
+  "runtime_test_record": "metadata/v739-runtime-test.md"
+}
