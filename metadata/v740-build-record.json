@@ -1,0 +1,16 @@
+{
+  "plugin": "StreamplayForAuras",
+  "version": 740,
+  "archive_sha256": "505d6feb9c5b73b5cfb6b1cb9cb0ae51bb65416194afeee24e529448a1b58a61",
+  "package_size_bytes": 2479210,
+  "dex_sha256": "75191cbf20c9a6275cbe40246d2bb9d0c0adbcfd5bf2eaa3d2ac66ad6da646f9",
+  "manifest_sha256": "4c4e8cc85fe4ae7e62d044096f1e31ff9418f7989171fcbfeaa5cee41ff6de9d",
+  "provider_count": 73,
+  "catalog_rails": 15,
+  "upstream_streamplay_version": 764,
+  "upstream_archive_sha256": "5585debe996d612cd2679e1f5de0824dab192d625d5342c659cb6333eaed0ed5",
+  "upstream_commit": "287f0e16b6a78baf09d665b9193a80214aaf1780",
+  "source_snapshot": "source/StreamplayForAuras-v740-smali.zip",
+  "source_archive_sha256": "5e2862fa423c95ed4293ce16f40f64e96ddaa5788baf2d77a4c7473e53a8a557",
+  "runtime_test_record": "metadata/v740-runtime-test.md"
+}
