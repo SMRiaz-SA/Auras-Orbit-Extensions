@@ -125,7 +125,7 @@ $Plugin = [ordered]@{
     name = 'StreamplayForAuras'
     internalName = 'StreamplayForAuras'
     authors = @('Phisher98', 'Hexated', 'Auras')
-    description = "AURAS adaptation of Phisher98 and Hexated's StreamPlay; $ProviderCount player sources."
+    description = if ($Metadata.count_basis) { "StreamPlay v$($Metadata.upstream_streamplay_version) with Auras home rails." } else { "AURAS adaptation of Phisher98 and Hexated's StreamPlay; $ProviderCount player sources." }
     repositoryUrl = $null
     tvTypes = @()
     language = 'en'
@@ -164,6 +164,6 @@ if ($OutputItems.Count -ne 3 -or $OutputFiles.Count -ne 3 -or
     throw 'Feed output must contain only StreamplayForAuras.cs3, plugins.json, and repo.json.'
 }
 
-"Prepared feed for StreamplayForAuras v$Version ($CatalogRails rails, $ProviderCount sources)."
+"Prepared feed for StreamplayForAuras v$Version ($CatalogRails rails)."
 "Package SHA-256: $ExpectedHash"
 "Feed output: $OutputPath"

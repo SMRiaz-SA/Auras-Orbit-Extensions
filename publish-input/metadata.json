@@ -1,15 +1,17 @@
 {
   "plugin": "StreamplayForAuras",
-  "version": 740,
-  "archive_sha256": "505d6feb9c5b73b5cfb6b1cb9cb0ae51bb65416194afeee24e529448a1b58a61",
-  "package_size_bytes": 2479210,
-  "dex_sha256": "75191cbf20c9a6275cbe40246d2bb9d0c0adbcfd5bf2eaa3d2ac66ad6da646f9",
-  "manifest_sha256": "4c4e8cc85fe4ae7e62d044096f1e31ff9418f7989171fcbfeaa5cee41ff6de9d",
-  "provider_count": 73,
+  "version": 741,
+  "archive_sha256": "e7c1df9ae2086d0a9ff4ee583f3cca040f0dcd975f72d9d214b411cbbbc6b341",
+  "package_size_bytes": 2478421,
+  "dex_sha256": "fe2fb5372ae3e9edbafc32d3b6e5c7ae51d1d640ad111ecbd696f68c5707b3d8",
+  "manifest_sha256": "d04c273e27c7ea70ebf947c207bd28905b379ddddce645774975212d681a3c9a",
+  "provider_count": 140,
   "catalog_rails": 15,
-  "upstream_streamplay_version": 764,
-  "upstream_archive_sha256": "5585debe996d612cd2679e1f5de0824dab192d625d5342c659cb6333eaed0ed5",
-  "upstream_commit": "287f0e16b6a78baf09d665b9193a80214aaf1780",
-  "source_snapshot": "source/StreamplayForAuras-v740-smali.zip",
-  "runtime_test_record": "metadata/v740-runtime-test.md"
+  "upstream_streamplay_version": 766,
+  "upstream_archive_sha256": "a4f96b6cdcc88e47885477ddf6a2020f8af97ba96fc7c0120c1f5b4f2b2dc7ad",
+  "upstream_commit": "003e72a02faf94e484293f2bc1911f9487aa36ac",
+  "source_snapshot": "source/StreamplayForAuras-v741-smali.zip",
+  "source_archive_sha256": "7784dc358bfc1763de0cf0f969e5f8ee7135f775dbfdae3d73d2ad7aabf658e3",
+  "runtime_test_record": "metadata/v741-runtime-test.md",
+  "count_basis": "Desktop registered 140 extractor facades during local installation."
 }

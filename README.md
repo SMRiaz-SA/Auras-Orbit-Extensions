@@ -16,7 +16,7 @@ After adding it, find and install **StreamplayForAuras** in the repository.
 
 ## StreamplayForAuras
 
-Current version: **740**
+Current version: **741**
 
 StreamplayForAuras brings the StreamPlay catalogue and provider list to Orbit. It follows the official Phisher StreamPlay provider set and keeps the Auras home catalogue layout.
 
