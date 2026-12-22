@@ -1,0 +1,17 @@
+{
+  "plugin": "StreamplayForAuras",
+  "version": 742,
+  "archive_sha256": "97a329bbab09536f12aedc9b3f6ff6b260ab43e255b87502622db0670e25f7e7",
+  "package_size_bytes": 2522799,
+  "dex_sha256": "8e8e61291976fd26c8bd09a4c8a7f8e750d9fee7b6e74afa0c60f6deaae8eca2",
+  "manifest_sha256": "494707b6354090da00dd67daed467144dca53838013022ecb8733091773951bd",
+  "provider_count": 140,
+  "catalog_rails": 15,
+  "upstream_streamplay_version": 771,
+  "upstream_archive_sha256": "1d9c31290ec116bb7c2f9bad2c09147757fdbab46b6284ed9982d64516b188fb",
+  "upstream_commit": "6b4bd80925f0d53b24f25bfe6bed6c1d388a2dfb",
+  "source_snapshot": "source/StreamplayForAuras-v742-smali.zip",
+  "source_archive_sha256": "01c25032a826802508c344ddfbe47221eb59a48cd3afac4ee28815364f8dc2c0",
+  "runtime_test_record": "metadata/v742-runtime-test.md",
+  "count_basis": "Portable Orbit registered 140 extractor facades during local installation."
+}
