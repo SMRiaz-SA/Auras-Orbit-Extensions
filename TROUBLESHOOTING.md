@@ -1,6 +1,10 @@
 # StreamplayForAuras troubleshooting
 
-## Every title reports no playable links
+## Current release: v743
+
+v743 is based on official StreamPlay v774. The package and source checks passed, and the public feed hash was verified. Portable Orbit 1.0.0.35 has v743 installed with its profile checkbox off. v743 is not installed on the TV emulator; the local feed catalog displayed it, but catalog visibility is not an installation check. Live rails, title details, link resolution, and playback have not yet been verified for v743. See the [v743 runtime record](metadata/v743-runtime-test.md) and [build record](metadata/v743-build-record.json).
+
+## Historical v724/v727 no-links incident
 
 First check whether StreamPlay built its provider registry. If **Provider Toggles** also crashes, or the first playback exception points to `ProvidersListKt` / `buildProviders`, providers may never have been invoked. Do not begin by replacing website URLs or blaming each provider.
 
@@ -32,4 +36,6 @@ Orbit 1.0.0.17 on the TV emulator showed Movie and Series cards in the service r
 
 ## Publishing checks
 
-The feed workflow expects one package, matching metadata, and the exact two-entry CS3 archive (`classes.dex` and `manifest.json`). Run `scripts/prepare-feed.ps1` before pushing a package update to `main`; the manual **Publish plugin feed** workflow validates again before advancing `builds`. Never force-push the feed branch.
+The release input must match its recorded version, size, archive SHA-256, DEX SHA-256, and manifest SHA-256. The CS3 archive must contain exactly `classes.dex` and `manifest.json`. Run `scripts/prepare-feed.ps1` to validate the input and generate exactly `StreamplayForAuras.cs3`, `plugins.json`, and `repo.json`.
+
+For v743, the release and source were pushed to `main`, then the generated feed was committed from a detached worktree of `origin/builds` and pushed without force. Git's changed-file list may omit `repo.json` when its content is unchanged; verify that the full branch tree still contains all three feed files. Check the remote branch SHA, live plugin version and hash, downloaded package hash, and repository shortlink after pushing. The manual **Publish plugin feed** workflow remains available but was not run for v743.
