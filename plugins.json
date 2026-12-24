@@ -2,7 +2,7 @@
   {
     "url": "StreamplayForAuras.cs3",
     "status": 1,
-    "version": 742,
+    "version": 743,
     "apiVersion": 1,
     "name": "StreamplayForAuras",
     "internalName": "StreamplayForAuras",
@@ -11,12 +11,12 @@
       "Hexated",
       "Auras"
     ],
-    "description": "StreamPlay v771 with Auras home rails.",
+    "description": "StreamPlay v774 with Auras home rails.",
     "repositoryUrl": null,
     "tvTypes": [],
     "language": "en",
     "iconUrl": null,
-    "fileSize": 2522799,
-    "fileHash": "sha256-97a329bbab09536f12aedc9b3f6ff6b260ab43e255b87502622db0670e25f7e7"
+    "fileSize": 2601667,
+    "fileHash": "sha256-06201f25b2f7482906c6e93047d39f2acc7fdefb469db59d1d4fea104a13814f"
   }
 ]
