@@ -5,7 +5,7 @@ The current release includes a reconstructed Smali source snapshot, its assemble
 From this directory, run
 
 ```powershell
-pwsh -NoProfile -File .\build-v742.ps1
+pwsh -NoProfile -File .\build-v743.ps1
 ```
 
 The script verifies the source metadata and builds the CS3 package. Orbit users can install from the repository URL in the [main README](../README.md).

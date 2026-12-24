@@ -1,0 +1,46 @@
+{
+  "plugin": "StreamplayForAuras",
+  "version": 743,
+  "official_upstream": "StreamPlay",
+  "upstream_streamplay_version": 774,
+  "upstream_commit": "5f071e543bbec147430140713850074d0cdeeab4",
+  "upstream_archive_sha256": "d6abfa19c4c2f173c064755240e163cce9058b6f5dc040f222c39033957159aa",
+  "archive_sha256": "06201f25b2f7482906c6e93047d39f2acc7fdefb469db59d1d4fea104a13814f",
+  "package_size_bytes": 2601667,
+  "dex_sha256": "050d5733b0ec180deabbf78accec550467b072f85e8ad453378a9770e1a1161f",
+  "manifest_sha256": "bebad8721661dfa933fe989c9ba3bbc35b11686661ddb14d82e0a0eeba031532",
+  "source_snapshot": "source/StreamplayForAuras-v743-smali.zip",
+  "source_archive_sha256": "34508aa7fe02685e3e806cc8efe6cf14ce275ec4eb801e25694d24f73e3ae38e",
+  "class_counts": {
+    "official_upstream": 2715,
+    "modified_upstream_classes": 9,
+    "added_auras_helpers": 3,
+    "removed_upstream_classes": 0,
+    "output": 2718
+  },
+  "unchanged_upstream_provider_extractor_source_files": 843,
+  "catalog_rails": [
+    "Popular Movies",
+    "Popular TV Shows",
+    "Airing Today TV Shows",
+    "Netflix",
+    "Amazon",
+    "Disney+",
+    "Hulu",
+    "Apple TV+",
+    "HBO",
+    "Paramount+",
+    "Peacock",
+    "Indian Movies",
+    "Indian Series",
+    "Pakistani Series",
+    "Turkish Content"
+  ],
+  "indian_popularity_sort_routes": 2,
+  "verification": {
+    "static_script_status": "passed",
+    "clean_source_archive_rebuild": "matched archive SHA-256",
+    "independent_audit": "passed",
+    "runtime_status": "portable desktop installed and registered; TV feed catalog verified, package not installed; live catalog and playback not tested"
+  }
+}

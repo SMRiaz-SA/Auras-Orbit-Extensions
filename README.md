@@ -16,9 +16,9 @@ After adding it, find and install **StreamplayForAuras** in the repository.
 
 ## StreamplayForAuras
 
-Current version: **742**
+Current version: **743**
 
-StreamplayForAuras brings the StreamPlay catalogue and provider list to Orbit. It follows the official Phisher StreamPlay provider set and keeps the Auras home catalogue layout.
+StreamplayForAuras follows the official Phisher StreamPlay v774 provider set and keeps the Auras home catalogue layout. No additional providers or playback sources are added.
 
 Anime is off by default for a new setup. You can enable it in the plugin settings. Available titles and playback links depend on the providers.
 
