@@ -1,0 +1,12 @@
+{
+  "upstream_commit": "8651cc53a44965846cb5f4291c5e2da07da94dd3",
+  "plugin": "StreamplayForAuras",
+  "smali_jar_sha256": "32fa0e88a6c397b3922201adf5f3e534fbaed5a663c71d0c558c3ddce0af844a",
+  "manifest_sha256": "9788f77ea5eaf709681c41e54497ff77fdbc7c8291ff271a95b255f727395fa9",
+  "source_scope": "Accepted v743 Auras rails, display preferences, card years, first-profile defaults, Indian popularity sorting, and guarded details recovery rebased onto official StreamPlay v777. Provider and playback implementation retained from v777.",
+  "class_count": 2717,
+  "version": 744,
+  "upstream_archive_sha256": "4fb91718489173e6e7606a328a8a01165c3dbcbd17454f111824371993515c7a",
+  "dex_sha256": "fbbb6e2aecf54e970d57ebf74c07b8a799c3c9b81f99c7c5db45904b2234dfd0",
+  "upstream_streamplay_version": 777
+}
