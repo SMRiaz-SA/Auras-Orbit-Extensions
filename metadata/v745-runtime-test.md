@@ -15,3 +15,7 @@ Date: 29 December 2026 UTC.
 ## Scope and limits
 
 This confirms package installation only. The package remains disabled. No Orbit enablement, live catalog, title/details, source-resolution, or playback test was performed. The public Auras GitHub feed was at v744 when v745 was installed locally.
+
+## Subsequent publication check
+
+After the local installation, v745 was published to [main](https://github.com/SMRiaz-SA/Auras-Orbit-Extensions/commit/dfb80714fcb9c18d82d4ff319196e66c154f39b3) and the [builds feed](https://github.com/SMRiaz-SA/Auras-Orbit-Extensions/commit/feb19cc625a3edcf879a1ec14ac2a81e12611c87). The live index reported v745 with the expected package hash. The downloaded CS3 was 2,619,116 bytes and matched SHA-256 `db0603f128eece7e406d2283cf251f6b0351be9f4168fa6e2dbe6cc4bc971a6c`; `https://cutt.ly/aurasrepo` resolved to the published `builds/repo.json`. This did not add catalog, details, source-resolution, or playback testing.

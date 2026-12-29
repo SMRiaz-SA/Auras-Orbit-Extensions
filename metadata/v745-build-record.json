@@ -67,6 +67,21 @@
     "ported_from_v744": 24,
     "total_aura_method_changes": 25
   },
+  "publication": {
+    "main_commit": "dfb80714fcb9c18d82d4ff319196e66c154f39b3",
+    "builds_commit": "feb19cc625a3edcf879a1ec14ac2a81e12611c87",
+    "feed_files": [
+      "StreamplayForAuras.cs3",
+      "plugins.json",
+      "repo.json"
+    ],
+    "live_index_version": 745,
+    "live_index_file_hash": "sha256-db0603f128eece7e406d2283cf251f6b0351be9f4168fa6e2dbe6cc4bc971a6c",
+    "downloaded_package_sha256": "db0603f128eece7e406d2283cf251f6b0351be9f4168fa6e2dbe6cc4bc971a6c",
+    "downloaded_package_size_bytes": 2619116,
+    "aurasrepo_redirect_verified": true,
+    "manual_actions_workflow": "not run; validated feed was pushed directly without force"
+  },
   "verification": {
     "runtime_status": "installed on TV emulator emulator-5554 via the local loopback feed and left disabled; no live catalog, details, source-resolution, or playback testing performed",
     "primary_build": "passed",
