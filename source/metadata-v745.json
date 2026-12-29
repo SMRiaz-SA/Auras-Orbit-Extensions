@@ -1,0 +1,16 @@
+{
+  "upstream_commit": "df22be3649918e410e2bf67869f7edd4ee98584a",
+  "observed_branch_head": "009a8b2a636419849f0e72556433a52d7b35dc35",
+  "plugin": "StreamplayForAuras",
+  "version": 745,
+  "official_upstream": "StreamPlay",
+  "upstream_streamplay_version": 779,
+  "upstream_archive_sha256": "661cfe6eae8fc2ccf552630ae3d5cf6eb4825161ff77f35bba5f6727f5d07c7b",
+  "upstream_feed_sha256": "cfe9a3ca27a669e84bc16266132595291d7a6fb8454d66e1d366fa8dc5eec021",
+  "observed_head_feed_sha256": "a2a050a4d086ada55576bc9e213e19339042f75a87f94dda0cf4646b3e5d7a54",
+  "smali_jar_sha256": "32fa0e88a6c397b3922201adf5f3e534fbaed5a663c71d0c558c3ddce0af844a",
+  "manifest_sha256": "a006b4732e39641b05ed0d3016573e668a38c6015848cdbbf46f8cd01302127e",
+  "dex_sha256": "b3fc8ff470e4b0948c48d4cb0f7e41bdea76b70b9f80ed0a8edb40fa67c9e988",
+  "class_count": 2726,
+  "source_scope": "Accepted Auras v744 presentation, catalog rails, saved/default preferences, home-card years, Indian popularity sort, and guarded-details recovery rebased onto exact official StreamPlay v779 from artifact-introduction commit df22be3649918e410e2bf67869f7edd4ee98584a. Provider, extractor, and playback implementation retained from v779."
+}

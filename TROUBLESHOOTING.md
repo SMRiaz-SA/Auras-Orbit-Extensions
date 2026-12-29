@@ -1,12 +1,12 @@
 # StreamplayForAuras troubleshooting
 
-## Current release: v744
+## Current release: v745
 
-The current package in this checkout is StreamplayForAuras v744, based on official Phisher StreamPlay v777 (build commit `8651cc53a44965846cb5f4291c5e2da07da94dd3`). Its package SHA-256 is `e649233b6064d10bf6f576c4a5b3d2c50e63cbe7e43bce062bc55f7d279625ac`; its embedded DEX SHA-256 is `fbbb6e2aecf54e970d57ebf74c07b8a799c3c9b81f99c7c5db45904b2234dfd0`.
+The current prepared package in this checkout is StreamplayForAuras v745, based on official Phisher StreamPlay v779 (artifact commit `df22be3649918e410e2bf67869f7edd4ee98584a`). Its package SHA-256 is `db0603f128eece7e406d2283cf251f6b0351be9f4168fa6e2dbe6cc4bc971a6c`; its embedded DEX SHA-256 is `b3fc8ff470e4b0948c48d4cb0f7e41bdea76b70b9f80ed0a8edb40fa67c9e988`.
 
-The static verifier and independent artifact audit passed. They confirm package/source integrity and the recorded Auras customizations; they do not establish Orbit installation compatibility, live catalogs, title details, link resolution, or playback. No runtime test was performed for v744.
+Static verification and the independent artifact audit passed. v745 was installed on a TV emulator through the local feed and left disabled. No live catalog, title or episode details, source-resolution, or playback test was performed. The public feed was v744 at installation time.
 
-When installing from the feed, verify its version and file hash against the v744 build record.
+When installing from the public feed, verify its version and file hash against the matching build record.
 
 ## Check a package before troubleshooting
 
@@ -19,6 +19,6 @@ If Provider Toggles crashes or the first exception points to `ProvidersListKt` o
 
 ## Publishing checks
 
-Validate the package against `metadata/v744-build-record.json`. The CS3 archive must contain exactly `classes.dex` and `manifest.json`. Run `scripts/prepare-feed.ps1` to validate the release input and generate exactly `StreamplayForAuras.cs3`, `plugins.json`, and `repo.json`.
+Validate the package against `metadata/v745-build-record.json`. The CS3 archive must contain exactly `classes.dex` and `manifest.json`. Run `scripts/prepare-feed.ps1` to validate the release input and generate exactly `StreamplayForAuras.cs3`, `plugins.json`, and `repo.json`.
 
 After each publication, verify both branch SHAs, the live plugin version and hash, the downloaded package hash, and the repository shortlink. A successful push alone does not verify the feed.

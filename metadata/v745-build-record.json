@@ -1,0 +1,82 @@
+{
+  "plugin": "StreamplayForAuras",
+  "version": 745,
+  "official_upstream": "StreamPlay",
+  "upstream_streamplay_version": 779,
+  "upstream_branch": "builds",
+  "upstream_artifact_commit": "df22be3649918e410e2bf67869f7edd4ee98584a",
+  "upstream_artifact_commit_timestamp_utc": "2026-12-27T09:18:58Z",
+  "observed_branch_head": "009a8b2a636419849f0e72556433a52d7b35dc35",
+  "upstream_archive": "upstream/StreamPlay-v779.cs3",
+  "upstream_archive_sha256": "661cfe6eae8fc2ccf552630ae3d5cf6eb4825161ff77f35bba5f6727f5d07c7b",
+  "upstream_feed_snapshot": "upstream/official-plugins-v779.json",
+  "upstream_feed_sha256": "cfe9a3ca27a669e84bc16266132595291d7a6fb8454d66e1d366fa8dc5eec021",
+  "observed_head_feed_snapshot": "upstream/official-plugins-observed-head.json",
+  "observed_head_feed_sha256": "a2a050a4d086ada55576bc9e213e19339042f75a87f94dda0cf4646b3e5d7a54",
+  "upstream_dex_sha256": "1d1281fe321ede24a44f3c6e108735e90eec0e21fba439c835b3cb86dd5c63ae",
+  "upstream_manifest_sha256": "65a1263350ff1b57370463a18d9dff3283b5aa3b8a45e96e2a046f4617601a40",
+  "archive": "StreamplayForAuras-v745.cs3",
+  "archive_sha256": "db0603f128eece7e406d2283cf251f6b0351be9f4168fa6e2dbe6cc4bc971a6c",
+  "package_size_bytes": 2619116,
+  "package_entries": [
+    "classes.dex",
+    "manifest.json"
+  ],
+  "dex_sha256": "b3fc8ff470e4b0948c48d4cb0f7e41bdea76b70b9f80ed0a8edb40fa67c9e988",
+  "manifest_sha256": "a006b4732e39641b05ed0d3016573e668a38c6015848cdbbf46f8cd01302127e",
+  "manifest_identity": {
+    "pluginClassName": "com.phisher98.StreamPlayPlugin",
+    "requiresResources": false,
+    "version": 745,
+    "name": "StreamplayForAuras"
+  },
+  "source_archive": "StreamplayForAuras-v745-smali.zip",
+  "source_archive_sha256": "b4ff60948d42c55ce2d9f25b32ccc0934c0276f58567d8b30618a8f26f41b730",
+  "source_archive_size_bytes": 15770577,
+  "class_counts": {
+    "official_removed_classes": 0,
+    "official_changed_existing_classes": 984,
+    "output": 2726,
+    "official_added_classes": 9,
+    "added_auras_helpers": 3,
+    "official_upstream": 2723,
+    "modified_upstream_classes": 9
+  },
+  "unchanged_upstream_provider_extractor_source_files": 844,
+  "provider_extractor_source_path_list_sha256": "2db86a592a8f2d9d16fa9b3baa719c49405c38ca12085fef00b15a80706f0cc7",
+  "catalog_rails": [
+    "Popular Movies",
+    "Popular TV Shows",
+    "Airing Today TV Shows",
+    "Netflix",
+    "Amazon",
+    "Disney+",
+    "Hulu",
+    "Apple TV+",
+    "HBO",
+    "Paramount+",
+    "Peacock",
+    "Indian Movies",
+    "Indian Series",
+    "Pakistani Series",
+    "Turkish Content"
+  ],
+  "indian_popularity_sort_routes": 2,
+  "auras_method_counts": {
+    "added_from_v744": 1,
+    "ported_from_v744": 24,
+    "total_aura_method_changes": 25
+  },
+  "verification": {
+    "runtime_status": "installed on TV emulator emulator-5554 via the local loopback feed and left disabled; no live catalog, details, source-resolution, or playback testing performed",
+    "primary_build": "passed",
+    "rebase_script_status": "passed; zero conflicts",
+    "static_script": "verify-v745.cjs",
+    "static_script_status": "passed",
+    "clean_source_archive_rebuild": "matched canonical package SHA-256",
+    "package_entry_validation": "passed; exact entries classes.dex and manifest.json",
+    "rebase_script": "rebase-v745.cjs",
+    "repeat_source_archive_rebuild_after_record_fix": "matched canonical package SHA-256 at build/StreamplayForAuras-v745-source-archive-rebuild-verified.cs3",
+    "provider_inventory_record_correction": "Corrected from PowerShell case-insensitive pattern and culture sort (912, c964cd27...) to verifier case-sensitive path inventory (844, 2db86a592a8f2d9d16fa9b3baa719c49405c38ca12085fef00b15a80706f0cc7); all source files are byte-identical to v779."
+  }
+}
